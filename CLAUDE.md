@@ -1,1 +1,0 @@
-/home/notfaizen/Desktop/CIT HW & Projects/FDR-2601/NextJS/nextjs-ecommerce-cabbage-organic-food/AGENTS.md
