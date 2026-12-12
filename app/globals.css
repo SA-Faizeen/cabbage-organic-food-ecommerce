@@ -147,6 +147,7 @@
   button[type="submit"]:focus-visible {
     @apply outline-2 outline-brand-dark outline-offset-1;
   }
+
 }
 
 .dark {

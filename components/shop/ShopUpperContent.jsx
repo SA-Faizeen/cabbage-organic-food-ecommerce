@@ -1,3 +1,5 @@
+"use client"
+
 import { BsGridFill } from "react-icons/bs";
 import { FaListUl } from "react-icons/fa";
 import { FiChevronDown } from "react-icons/fi";
@@ -18,9 +20,9 @@ function SelectBox({ label, value, className }) {
 }
 
 const viewButtonClass =
-  "flex h-7.5 w-8 items-center justify-center bg-white text-deep shadow-[0_3px_10px_rgba(0,0,0,0.06)]";
+  "flex h-7.5 w-8 cursor-pointer items-center justify-center bg-white text-deep shadow-[0_3px_10px_rgba(0,0,0,0.06)]";
 
-export default function ShopUpperContent() {
+export default function ShopUpperContent({ view, onViewChange }) {
   return (
     <section className={`pt-28.25 pb-14.25`}>
       <Container className="flex items-start justify-between">
@@ -60,16 +62,20 @@ export default function ShopUpperContent() {
             <button
               type="button"
               aria-label="Grid view"
-              className={viewButtonClass}
+              aria-pressed={view === "grid"}
+              onClick={() => onViewChange("grid")}
+              className={`${viewButtonClass} aria-pressed:bg-brand aria-pressed:text-white`}
             >
-              <BsGridFill className="text-[10px]" />
+              <BsGridFill />
             </button>
             <button
               type="button"
               aria-label="List view"
-              className={viewButtonClass}
+              aria-pressed={view === "list"}
+              onClick={() => onViewChange("list")}
+              className={`${viewButtonClass} aria-pressed:bg-brand aria-pressed:text-white`}
             >
-              <FaListUl className="text-[13px]" />
+              <FaListUl />
             </button>
           </div>
 

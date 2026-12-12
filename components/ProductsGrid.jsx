@@ -5,7 +5,7 @@ import { BsCart3 } from "react-icons/bs";
 import { FaRegHeart } from "react-icons/fa";
 import { FiZoomIn } from "react-icons/fi";
 
-export function ProductsGridItem({ label }) {
+export function ProductsGridItem({ label, price }) {
   return (
     <div
       className={`flex flex-col shadow-[0px_3px_21px_rgba(55,55,213,0.071)] transition-[shadow,translate] duration-300 hover:-translate-y-1 hover:shadow-[0px_7px_21px_rgba(55,55,213,0.141)]`}
@@ -25,7 +25,7 @@ export function ProductsGridItem({ label }) {
         >
           {label}
         </h3>
-        <p className={`mt-1 text-sm text-navy`}>$19.00</p>
+        <p className={`mt-1 text-sm text-navy`}>{price}</p>
       </div>
     </div>
   );
